@@ -71,7 +71,6 @@ Object.assign(TRANSLATIONS.es, {
   "home.meta.title": "Nexa — Compras mejor informadas. Inventario a la vista.",
   "home.hero.title": "Compras mejor informadas.<br>Inventario a la vista.",
   "home.hero.lead": "Catálogo e inventario B2B para importadores, distribuidores y mayoristas.",
-  "home.hero.ctaPrimary": "Para compradores",
   "home.hero.ctaSecondary": "Para tu almacén",
   "home.hero.stat1Value": "Buyer Mobile",
   "home.hero.stat1": "Catálogo, precios y disponibilidad para quien compra",
@@ -154,8 +153,8 @@ Object.assign(TRANSLATIONS.es, {
   "home.capabilities.delivery.metaTitle": "Diseño objetivo",
   "home.capabilities.delivery.metaCopy": "Sin persona, hora ni evidencia ficticia",
   "home.product.badge": "Sobre Nexa",
-  "home.product.title": "Un producto B2B con límites V1 explícitos.",
-  "home.product.copy": "El alcance aceptado organiza solicitudes, inventario, despacho y documentos para importadores, distribuidores y mayoristas. Las páginas de equipo y producto quedan como placeholders.",
+  "home.product.title": "Compras y operaciones en dos apps",
+  "home.product.copy": "Nexa conecta las solicitudes de compra con el inventario y el despacho para importadores, distribuidores y mayoristas.",
   "home.product.gridAria": "Modulos del producto Nexa",
   "home.product.card1.title": "Compradores autorizados",
   "home.product.card1.copy": "Relación de comprador con su tenant proveedor vigente; no es un portal de acceso público.",
@@ -180,15 +179,6 @@ Object.assign(TRANSLATIONS.es, {
   "home.adopt.support.title": "Integraciones fuera de V1",
   "home.adopt.support.copy": "IoT, GPS, integraciones fiscales y servicios externos requieren decisiones y evidencia posteriores.",
   "home.adopt.support.cta": "Ver preguntas frecuentes →",
-  "home.cta.step1.title": "Registra tu empresa",
-  "home.cta.step1.copy": "Define los datos base de tu organizacion y workspace.",
-  "home.cta.step2.title": "Configura tu operacion",
-  "home.cta.step2.copy": "Organiza catalogo, equipo, almacenes y reglas desde el inicio.",
-  "home.cta.step3.title": "Empieza con trazabilidad",
-  "home.cta.step3.copy": "Pedidos, inventario, despacho y Buyer Portal comparten el mismo flujo.",
-  "home.cta.headline": "Revisa el alcance de Nexa<br>y su estado actual.",
-  "home.cta.primary": "Ver el alcance",
-  "home.cta.secondary": "Abrir FAQ",
   "shared.nav.login.seller.title": "Equipo operativo",
   "shared.nav.login.seller.desc": "La disponibilidad de acceso público aún no está publicada.",
   "shared.nav.login.buyer.title": "Compradores autorizados",
@@ -694,7 +684,6 @@ Object.assign(TRANSLATIONS.en, {
   "home.meta.title": "Nexa — Better buying decisions. Inventory in view.",
   "home.hero.title": "Better buying decisions.<br>Inventory in view.",
   "home.hero.lead": "B2B catalog and inventory for importers, distributors, and wholesalers.",
-  "home.hero.ctaPrimary": "For buyers",
   "home.hero.ctaSecondary": "For your warehouse",
   "home.hero.stat1Value": "Buyer Mobile",
   "home.hero.stat1": "Catalog, prices, and availability for buyers",
@@ -778,8 +767,8 @@ Object.assign(TRANSLATIONS.en, {
   "home.capabilities.delivery.metaTitle": "Target design",
   "home.capabilities.delivery.metaCopy": "No fictional person, time, or evidence",
   "home.product.badge": "About Nexa",
-  "home.product.title": "A B2B product with explicit V1 boundaries.",
-  "home.product.copy": "Accepted scope organizes requests, inventory, dispatch, and documents for importers, distributors, and wholesalers. The Team and Product pages remain placeholders.",
+  "home.product.title": "Two apps for purchasing and operations",
+  "home.product.copy": "Nexa connects purchase requests to inventory and dispatch for importers, distributors, and wholesalers.",
   "home.product.gridAria": "Nexa product modules",
   "home.product.card1.title": "Authorized buyers",
   "home.product.card1.copy": "Buyer relationship with a current supplier tenant; not public portal access.",
@@ -804,15 +793,6 @@ Object.assign(TRANSLATIONS.en, {
   "home.adopt.support.title": "Integrations outside V1",
   "home.adopt.support.copy": "IoT, GPS, tax integrations, and external services are deferred pending later decisions and evidence.",
   "home.adopt.support.cta": "Read the FAQ →",
-  "home.cta.step1.title": "Register your company",
-  "home.cta.step1.copy": "Define the base details for your organization and workspace.",
-  "home.cta.step2.title": "Configure your operation",
-  "home.cta.step2.copy": "Organize catalog, team, warehouses, and rules from the start.",
-  "home.cta.step3.title": "Start with traceability",
-  "home.cta.step3.copy": "Orders, inventory, dispatch, and Buyer Portal share the same flow.",
-  "home.cta.headline": "Review Nexa’s scope<br>and current status.",
-  "home.cta.primary": "View product scope",
-  "home.cta.secondary": "Open FAQ",
   "shared.nav.login.seller.title": "Operations team",
   "shared.nav.login.seller.desc": "Public access availability has not been published.",
   "shared.nav.login.buyer.title": "Authorized buyers",
@@ -1322,19 +1302,6 @@ Object.assign(TRANSLATIONS.es, {
   "company.team.diego.focus": "Liderazgo de equipo, producto, arquitectura y calidad",
   "company.team.gino.focus": "Desarrollo backend y programación",
   "company.team.joaquin.focus": "Análisis de datos, calidad y validación",
-  "placeholder.status.kicker": "En preparación",
-  "placeholder.status.title": "Contenido pendiente de publicación",
-  "placeholder.status.pill": "En preparación",
-  "placeholder.team.badge": "Sobre el equipo",
-  "placeholder.team.title": "Perfiles del equipo",
-  "placeholder.team.copy": "Esta página queda pendiente de publicación hasta validar su contenido. Consulta los perfiles disponibles en la página de Nexa.",
-  "placeholder.team.meta": "La página final está pendiente de revisión.",
-  "placeholder.product.badge": "Sobre el producto",
-  "placeholder.product.title": "Información del producto",
-  "placeholder.product.copy": "Esta página queda pendiente de publicar una descripción aprobada. Consulta el alcance V1 disponible en la plataforma.",
-  "placeholder.product.meta": "La página final está pendiente de revisión.",
-  "placeholder.notice.title": "Contenido en revisión",
-  "placeholder.notice.copy": "Esta sección aún no está publicada. No representa una funcionalidad disponible.",
   "placeholder.cta": "Volver al alcance de producto"
 });
 Object.assign(TRANSLATIONS.en, {
@@ -1411,24 +1378,35 @@ Object.assign(TRANSLATIONS.en, {
   "company.team.diego.focus": "Team leadership, product, architecture, and quality",
   "company.team.gino.focus": "Backend development and programming",
   "company.team.joaquin.focus": "Data analysis, quality, and validation",
-  "placeholder.status.kicker": "In preparation",
-  "placeholder.status.title": "Content pending publication",
-  "placeholder.status.pill": "In preparation",
-  "placeholder.team.badge": "About the team",
-  "placeholder.team.title": "Team profiles",
-  "placeholder.team.copy": "This page remains unpublished until its content is validated. See available profiles on the Nexa page.",
-  "placeholder.team.meta": "The final page is pending review.",
-  "placeholder.product.badge": "About the product",
-  "placeholder.product.title": "Product information",
-  "placeholder.product.copy": "This page remains unpublished until an approved product description is ready. See the available V1 scope on the platform page.",
-  "placeholder.product.meta": "The final page is pending review.",
-  "placeholder.notice.title": "Content under review",
-  "placeholder.notice.copy": "This section has not been published. It does not represent an available function.",
   "placeholder.cta": "Back to product scope"
 });
 Object.assign(TRANSLATIONS.es, {
-  "placeholder.team.pageTitle": "Nexa — Sobre el equipo",
-  "placeholder.product.pageTitle": "Nexa — Sobre el producto",
+  "shared.skipToContent": "Saltar al contenido",
+  "about.product.pageTitle": "Nexa — Sobre el producto",
+  "about.product.meta": "Conoce Nexa Buyer y Nexa Operations, las apps de Nexa para compras, inventario y despacho B2B.",
+  "about.product.keywords": "Nexa, compras B2B, catálogo, inventario, despacho, Android",
+  "about.product.title": "Compras y operaciones, de la solicitud a la entrega",
+  "about.product.copy": "Nexa Buyer permite a los compradores autorizados consultar el catálogo y seguir sus pedidos. Nexa Operations reúne tareas de ventas, almacén y despacho para el equipo que los atiende.",
+  "about.product.apps": "Dos apps de prueba para Android",
+  "about.product.videoTitle": "Sobre el producto · AV2",
+  "about.product.videoCopy": "Primera demostración del catálogo de Buyer y del recorrido de almacén en Operations.",
+  "about.team.pageTitle": "Nexa — Sobre el equipo",
+  "about.team.meta": "Conoce al equipo que diseñó, desarrolló y probó las apps móviles de Nexa para el curso de Aplicaciones para Dispositivos Móviles de la UPC.",
+  "about.team.keywords": "Nexa, equipo, UPC, aplicaciones móviles, software",
+  "about.team.title": "El equipo detrás de Nexa",
+  "about.team.copy": "Somos cinco estudiantes de la UPC. Diseñamos y desarrollamos las apps Buyer y Operations como parte del curso de Aplicaciones para Dispositivos Móviles.",
+  "about.team.videoTitle": "Sobre el equipo · AV2",
+  "about.team.videoCopy": "En esta presentación conocemos a los cinco integrantes del proyecto.",
+  "about.team.profiles": "Ver perfiles del equipo",
+  "home.downloads.title": "Prueba Nexa en Android",
+  "home.downloads.cta": "Descargar APKs",
+  "home.downloads.firebase": "Abrir Firebase App Distribution",
+  "home.downloads.inviteTitle": "¿Recibiste una invitación?",
+  "home.downloads.inviteCopy": "Abre Firebase con el correo invitado. El acceso a ICISA se gestiona por separado.",
+  "home.downloads.buyer": "Para compradores autorizados. Catálogo, solicitudes y seguimiento.",
+  "home.downloads.operations": "Para ventas, almacén y logística. Preparación y despacho."
+});
+Object.assign(TRANSLATIONS.es, {
   "company.principle.clarity.title": "Claridad",
   "company.principle.clarity.copy": "Hacer visible la información necesaria para cada responsabilidad.",
   "company.principle.continuity.title": "Continuidad",
@@ -1437,8 +1415,32 @@ Object.assign(TRANSLATIONS.es, {
   "company.principle.traceability.copy": "Relacionar decisiones, resultados y evidencias con su hecho de negocio."
 });
 Object.assign(TRANSLATIONS.en, {
-  "placeholder.team.pageTitle": "Nexa — About the team",
-  "placeholder.product.pageTitle": "Nexa — About the product",
+  "shared.skipToContent": "Skip to content",
+  "about.product.pageTitle": "Nexa — About the Product",
+  "about.product.meta": "Meet Nexa Buyer and Nexa Operations, the Nexa apps for B2B purchasing, inventory, and dispatch.",
+  "about.product.keywords": "Nexa, B2B purchasing, catalog, inventory, dispatch, Android",
+  "about.product.title": "Purchasing and operations, from request to delivery",
+  "about.product.copy": "Nexa Buyer lets authorized buyers browse the catalog and track their orders. Nexa Operations brings together the sales, warehouse, and dispatch tasks for the teams that handle them.",
+  "about.product.apps": "Two Android apps for testing",
+  "about.product.videoTitle": "About the Product · AV2",
+  "about.product.videoCopy": "First demo of the Buyer catalog and the Warehouse workflow in Operations.",
+  "about.team.pageTitle": "Nexa — About the Team",
+  "about.team.meta": "Meet the team that designed, built, and tested the Nexa mobile apps for the Mobile Applications course at UPC.",
+  "about.team.keywords": "Nexa, team, UPC, mobile apps, software",
+  "about.team.title": "The team behind Nexa",
+  "about.team.copy": "We are five UPC students. We designed and built the Buyer and Operations apps for our Mobile Applications course.",
+  "about.team.videoTitle": "About the Team · AV2",
+  "about.team.videoCopy": "Meet all five members of the project team in this introduction.",
+  "about.team.profiles": "Meet the team",
+  "home.downloads.title": "Try Nexa on Android",
+  "home.downloads.cta": "Download APKs",
+  "home.downloads.firebase": "Open Firebase App Distribution",
+  "home.downloads.inviteTitle": "Received an invitation?",
+  "home.downloads.inviteCopy": "Open Firebase with the invited email address. ICISA access is managed separately.",
+  "home.downloads.buyer": "For authorized buyers. Browse the catalog, submit requests, and track orders.",
+  "home.downloads.operations": "For sales, warehouse, and logistics teams. Prepare and dispatch orders."
+});
+Object.assign(TRANSLATIONS.en, {
   "company.principle.clarity.title": "Clarity",
   "company.principle.clarity.copy": "Make the information needed for each responsibility visible.",
   "company.principle.continuity.title": "Continuity",
@@ -1733,6 +1735,13 @@ function applyLanguage(lang) {
     const key = el.getAttribute('data-i18n-aria-label');
     const translated = getTranslation(safeLang, key);
     el.setAttribute('aria-label', translated !== null ? translated : readDefault(el, 'ariaLabel'));
+  });
+
+  document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+    rememberDefault(el, 'title', el.getAttribute('title') || '');
+    const key = el.getAttribute('data-i18n-title');
+    const translated = getTranslation(safeLang, key);
+    el.setAttribute('title', translated !== null ? translated : readDefault(el, 'title'));
   });
 
   document.querySelectorAll('[data-i18n-content]').forEach((el) => {

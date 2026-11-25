@@ -95,7 +95,7 @@
           <button class="lang-switch-btn" type="button" data-lang-option="en">EN</button>
           <button class="lang-switch-btn is-active" type="button" data-lang-option="es">ES</button>
         </div>
-        <a href="pages/platform.html#modules" class="btn btn-primary btn-sm" id="nav-cta-mobile" data-i18n="shared.nav.registerWorkspace">Alcance del producto</a>
+        <a href="#get-started" class="btn btn-primary btn-sm" id="nav-cta-mobile" data-i18n="home.downloads.cta">Descargar APKs</a>
         <a href="pages/platform.html#modules" class="btn btn-secondary btn-sm navbar-login-btn" data-i18n="shared.nav.login">Acceso</a>
       </div>
     </div>
@@ -105,7 +105,7 @@
         <button class="lang-switch-btn" type="button" data-lang-option="en">EN</button>
         <button class="lang-switch-btn is-active" type="button" data-lang-option="es">ES</button>
       </div>
-      <a href="pages/platform.html#modules" class="btn btn-primary btn-sm" id="nav-cta" data-i18n="shared.nav.registerWorkspace">Alcance del producto</a>
+      <a href="#get-started" class="btn btn-primary btn-sm" id="nav-cta" data-i18n="home.downloads.cta">Descargar APKs</a>
       <div class="dropdown-trigger" id="nav-login-trigger">
         <button class="btn btn-secondary btn-sm navbar-login-btn dropdown-btn" type="button" id="nav-login"
                 aria-expanded="false" aria-controls="login-dropdown" aria-haspopup="true"
@@ -176,7 +176,7 @@
       <p class="app-hero-lead" data-i18n="home.hero.lead">Catálogo e inventario B2B para importadores, distribuidores y mayoristas.</p>
 
       <div class="app-hero-ctas">
-        <a href="pages/buyer-portal.html" class="btn btn-primary btn-lg" id="hero-cta-primary" data-i18n="home.hero.ctaPrimary">Para compradores</a>
+        <a href="#get-started" class="btn btn-primary btn-lg" id="hero-cta-primary" data-i18n="home.downloads.title">Prueba Nexa en Android</a>
         <a href="pages/platform.html#modules" class="btn btn-secondary-light btn-lg" id="hero-cta-platform" data-i18n="home.hero.ctaSecondary">Para tu almacén</a>
       </div>
 
@@ -606,9 +606,9 @@
     <div class="app-product-shell reveal">
       <div class="app-product-copy">
         <div class="badge mb-4" data-i18n="home.product.badge">Sobre Nexa</div>
-        <h2 id="product-headline" data-i18n="home.product.title">Un producto B2B con límites V1 explícitos.</h2>
-        <p data-i18n="home.product.copy">El alcance aceptado organiza solicitudes, inventario, despacho y documentos para importadores, distribuidores y mayoristas. Las páginas de equipo y producto quedan como placeholders.</p>
-
+        <h2 id="product-headline" data-i18n="home.product.title">Compras y operaciones en dos apps</h2>
+        <p data-i18n="home.product.copy">Nexa conecta las solicitudes de compra con el inventario y el despacho para importadores, distribuidores y mayoristas.</p>
+        <a href="pages/about-the-product.html" class="btn btn-secondary" data-i18n="shared.nav.aboutProduct">Sobre el producto</a>
       </div>
 
       <div class="app-product-grid" aria-label="Modulos del producto Nexa" data-i18n-aria-label="home.product.gridAria">
@@ -638,6 +638,18 @@
         </article>
       </div>
     </div>
+  </div>
+</section>
+<section class="section section-dark-team-video" id="about-product-video" aria-labelledby="about-product-video-title">
+  <div class="container">
+    <h2 class="section-title" id="about-product-video-title" data-i18n="about.product.videoTitle">Sobre el producto · AV2</h2>
+    <p data-i18n="about.product.videoCopy">Primera demostración del catálogo de Buyer y del recorrido de almacén en Operations.</p>
+    <div class="video-player-wrapper">
+      <iframe class="video-iframe" src="https://www.youtube-nocookie.com/embed/G2eSdN8vkjY" title="Sobre el producto · AV2"
+        data-i18n-title="about.product.videoTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+        allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <p class="team-video-link"><a href="https://www.youtube.com/shorts/G2eSdN8vkjY" data-i18n="company.team.videoLink">Ver en YouTube</a></p>
   </div>
 </section>
 <!-- /About the Product -->
@@ -714,37 +726,30 @@
   <div class="container-wide">
     <div class="app-cta-inner reveal">
 
-      <h2 id="cta-headline" data-i18n-html="home.cta.headline">Revisa el alcance de Nexa<br>y su estado actual.</h2>
-
+      <h2 id="cta-headline" data-i18n="home.downloads.title">Prueba Nexa en Android</h2>
       <div class="app-cta-steps">
         <div class="app-cta-step">
-          <span class="app-cta-step-num">1</span>
           <div>
-            <strong data-i18n="home.cta.step1.title">Registra tu empresa</strong>
-            <span data-i18n="home.cta.step1.copy">Define los datos base de tu organizacion y workspace.</span>
+            <strong>Nexa Buyer</strong>
+            <span data-i18n="home.downloads.buyer">Para compradores autorizados. Catálogo, solicitudes y seguimiento.</span>
           </div>
         </div>
-        <div class="app-cta-step-arrow" aria-hidden="true">→</div>
         <div class="app-cta-step">
-          <span class="app-cta-step-num">2</span>
           <div>
-            <strong data-i18n="home.cta.step2.title">Configura tu operacion</strong>
-            <span data-i18n="home.cta.step2.copy">Organiza catalogo, equipo, almacenes y reglas desde el inicio.</span>
+            <strong>Nexa Operations</strong>
+            <span data-i18n="home.downloads.operations">Para ventas, almacén y logística. Preparación y despacho.</span>
           </div>
         </div>
-        <div class="app-cta-step-arrow" aria-hidden="true">→</div>
         <div class="app-cta-step">
-          <span class="app-cta-step-num">3</span>
           <div>
-            <strong data-i18n="home.cta.step3.title">Empieza con trazabilidad</strong>
-            <span data-i18n="home.cta.step3.copy">Pedidos, inventario, despacho y Buyer Portal comparten el mismo flujo.</span>
+            <strong data-i18n="home.downloads.inviteTitle">¿Recibiste una invitación?</strong>
+            <span data-i18n="home.downloads.inviteCopy">Abre Firebase con el correo invitado. El acceso a ICISA se gestiona por separado.</span>
           </div>
         </div>
       </div>
-
       <div class="app-cta-buttons">
-        <a href="pages/platform.html#modules" class="btn btn-primary btn-lg" id="cta-primary" data-i18n="shared.nav.registerWorkspace">Alcance del producto</a>
-        <a href="pages/about-the-product.html" class="btn btn-secondary btn-lg" id="cta-secondary" data-i18n="shared.nav.aboutProduct">Sobre el producto</a>
+        <a href="https://github.com/nexa-suite/mobile/releases/tag/v3.0.2" class="btn btn-primary btn-lg" id="cta-primary" data-i18n="home.downloads.cta">Descargar APKs</a>
+        <a href="https://appdistribution.firebase.google.com/" class="btn btn-secondary btn-lg" id="cta-secondary" data-i18n="home.downloads.firebase">Abrir Firebase App Distribution</a>
       </div>
 
     </div>
@@ -754,10 +759,11 @@
 
 <section class="section section-dark-team-video" id="about-team-video" aria-labelledby="about-team-video-title">
   <div class="container">
-    <h2 class="section-title" id="about-team-video-title">About the Team</h2>
+    <h2 class="section-title" id="about-team-video-title" data-i18n="about.team.videoTitle">Sobre el equipo · AV2</h2>
+    <p data-i18n="about.team.videoCopy">En esta presentación conocemos a los cinco integrantes del proyecto.</p>
     <div class="video-player-wrapper">
-      <iframe class="video-iframe" src="https://www.youtube-nocookie.com/embed/ixMt-g-OH6Q" title="Nexa — About the Team"
-        loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+      <iframe class="video-iframe" src="https://www.youtube-nocookie.com/embed/ixMt-g-OH6Q" title="Sobre el equipo · AV2"
+        data-i18n-title="about.team.videoTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
         allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
     <p class="team-video-link"><a href="https://youtu.be/ixMt-g-OH6Q" data-i18n="company.team.videoLink">Ver en YouTube</a></p>

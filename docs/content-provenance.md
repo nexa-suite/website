@@ -24,4 +24,4 @@ The domain diagrams under `assets/img/domain/` are copied from the Mobile Report
 
 ## Publication boundary
 
-`pages/about-the-team.html` and `pages/about-the-product.html` remain explicit placeholders pending publication review. The company page lists reported areas of contribution, not invented executive titles.
+The home page and the two About pages show the [AV2 product demo](https://www.youtube.com/shorts/G2eSdN8vkjY) and the [AV2 team introduction](https://youtu.be/ixMt-g-OH6Q) from the Mobile Report. The home page links to the [Android test APKs](https://github.com/nexa-suite/mobile/releases/tag/v3.0.2) and [Firebase App Distribution](https://appdistribution.firebase.google.com/) for invited testers.

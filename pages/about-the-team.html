@@ -3,22 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#2563EB" />
-  <meta name="description" data-i18n-content="placeholder.team.meta" content="La página final está pendiente de revisión." />
+  <meta name="description" data-i18n-content="about.team.meta" content="Conoce al equipo que diseñó, desarrolló y probó las apps móviles de Nexa para el curso de Aplicaciones para Dispositivos Móviles de la UPC." />
+  <meta name="keywords" data-i18n-content="about.team.keywords" content="Nexa, equipo, UPC, aplicaciones móviles, software" />
   <meta name="author" content="Nexa" />
-  <meta property="og:title" data-i18n-content="placeholder.team.pageTitle" content="Nexa — Sobre el equipo" />
-  <meta property="og:description" data-i18n-content="placeholder.team.meta" content="La página final está pendiente de revisión." />
+  <meta property="og:title" data-i18n-content="about.team.pageTitle" content="Nexa — Sobre el equipo" />
+  <meta property="og:description" data-i18n-content="about.team.meta" content="Conoce al equipo que diseñó, desarrolló y probó las apps móviles de Nexa para el curso de Aplicaciones para Dispositivos Móviles de la UPC." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nexa-suite.github.io/website/pages/about-the-team.html" />
   <meta property="og:site_name" content="Nexa" />
   <link rel="canonical" href="https://nexa-suite.github.io/website/pages/about-the-team.html" />
-  <title data-i18n-content="placeholder.team.pageTitle">Nexa — Sobre el equipo</title>
+  <title data-i18n-content="about.team.pageTitle">Nexa — Sobre el equipo</title>
   <link rel="icon" type="image/svg+xml" href="../assets/img/main-nexa-small-icon.svg" />
   <link rel="stylesheet" href="../assets/css/main.css" />
 </head>
 <body data-page="about-team" data-lang="es">
-<a href="#about-the-team" class="skip-to-content">Skip to content</a>
+<a href="#about-the-team" class="skip-to-content" data-i18n="shared.skipToContent">Saltar al contenido</a>
 
 <nav class="navbar" id="navbar" role="navigation" aria-label="Navegacion principal" data-i18n-aria-label="shared.nav.aria">
   <div class="navbar-inner">
@@ -122,21 +123,13 @@
 
 <header class="page-hero page-hero-editorial" id="about-the-team" aria-labelledby="about-team-title">
   <div class="container-wide">
-    <div class="hero-split-layout reveal">
+    <div class="reveal">
       <div class="page-hero-copy page-hero-copy-left">
-        <div class="badge mb-4" data-i18n="placeholder.team.badge">Sobre el equipo</div>
-        <h1 id="about-team-title" data-i18n="placeholder.team.title">Perfiles del equipo</h1>
-        <p class="text-lead" data-i18n="placeholder.team.copy">Esta página queda pendiente de publicación hasta validar su contenido. Consulta los perfiles disponibles en la página de Nexa.</p>
+        <h1 id="about-team-title" data-i18n="about.team.title">El equipo detrás de Nexa</h1>
+        <p class="text-lead" data-i18n="about.team.copy">Somos cinco estudiantes de la UPC. Diseñamos y desarrollamos las apps Buyer y Operations como parte del curso de Aplicaciones para Dispositivos Móviles.</p>
         <div class="hero-cta-row">
-          <a href="platform.html#modules" class="btn btn-primary btn-lg" data-i18n="placeholder.cta">Volver al alcance de producto</a>
-          <a href="../index.html" class="btn btn-secondary btn-lg" data-i18n="shared.nav.home">Inicio</a>
-        </div>
-      </div>
-      <div class="hero-sidecard" aria-label="Estado de esta página">
-        <div class="hero-sidecard-kicker" data-i18n="placeholder.status.kicker">En preparación</div>
-        <div class="hero-sidecard-title" data-i18n="placeholder.status.title">Contenido pendiente de publicación</div>
-        <div class="hero-pill-grid">
-          <div class="page-hero-trust-pill" data-i18n="placeholder.status.pill">En preparación</div>
+          <a href="company.html#pixel-perfect-team" class="btn btn-primary btn-lg" data-i18n="about.team.profiles">Ver perfiles del equipo</a>
+          <a href="about-the-product.html" class="btn btn-secondary btn-lg" data-i18n="shared.nav.aboutProduct">Sobre el producto</a>
         </div>
       </div>
     </div>
@@ -144,15 +137,16 @@
 </header>
 
 <main>
-  <section class="section section-tight section-after-hero" aria-labelledby="placeholder-heading">
-    <div class="container-wide">
-      <article class="module-card reveal">
-        <div class="module-card-left">
-          <div class="module-card-number">—</div>
-          <h2 id="placeholder-heading" data-i18n="placeholder.notice.title">Contenido en revisión</h2>
-          <p data-i18n="placeholder.notice.copy">Esta sección aún no está publicada. No representa una funcionalidad disponible.</p>
-        </div>
-      </article>
+  <section class="section section-dark-team-video" id="about-team-video" aria-labelledby="about-team-video-title">
+    <div class="container">
+      <h2 class="section-title" id="about-team-video-title" data-i18n="about.team.videoTitle">Sobre el equipo · AV2</h2>
+      <p data-i18n="about.team.videoCopy">En esta presentación conocemos a los cinco integrantes del proyecto.</p>
+      <div class="video-player-wrapper">
+        <iframe class="video-iframe" src="https://www.youtube-nocookie.com/embed/ixMt-g-OH6Q" title="Sobre el equipo · AV2"
+          data-i18n-title="about.team.videoTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+          allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <p class="team-video-link"><a href="https://youtu.be/ixMt-g-OH6Q" data-i18n="company.team.videoLink">Ver en YouTube</a></p>
     </div>
   </section>
 </main>

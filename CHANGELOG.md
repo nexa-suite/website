@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add the AV2 product and team videos to the home page and their About pages.
+- Link the home page to Android test builds and Firebase App Distribution.
+
 ## v1.0.0 — 2026-10-05
 
 - Establish the stable release of the bilingual static Nexa Website.

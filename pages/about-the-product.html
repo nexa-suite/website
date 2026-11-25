@@ -3,22 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#2563EB" />
-  <meta name="description" data-i18n-content="placeholder.product.meta" content="La página final está pendiente de revisión." />
+  <meta name="description" data-i18n-content="about.product.meta" content="Conoce Nexa Buyer y Nexa Operations, las apps de Nexa para compras, inventario y despacho B2B." />
+  <meta name="keywords" data-i18n-content="about.product.keywords" content="Nexa, compras B2B, catálogo, inventario, despacho, Android" />
   <meta name="author" content="Nexa" />
-  <meta property="og:title" data-i18n-content="placeholder.product.pageTitle" content="Nexa — Sobre el producto" />
-  <meta property="og:description" data-i18n-content="placeholder.product.meta" content="La página final está pendiente de revisión." />
+  <meta property="og:title" data-i18n-content="about.product.pageTitle" content="Nexa — Sobre el producto" />
+  <meta property="og:description" data-i18n-content="about.product.meta" content="Conoce Nexa Buyer y Nexa Operations, las apps de Nexa para compras, inventario y despacho B2B." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nexa-suite.github.io/website/pages/about-the-product.html" />
   <meta property="og:site_name" content="Nexa" />
   <link rel="canonical" href="https://nexa-suite.github.io/website/pages/about-the-product.html" />
-  <title data-i18n-content="placeholder.product.pageTitle">Nexa — Sobre el producto</title>
+  <title data-i18n-content="about.product.pageTitle">Nexa — Sobre el producto</title>
   <link rel="icon" type="image/svg+xml" href="../assets/img/main-nexa-small-icon.svg" />
   <link rel="stylesheet" href="../assets/css/main.css" />
 </head>
 <body data-page="about-product" data-lang="es">
-<a href="#about-the-product" class="skip-to-content">Skip to content</a>
+<a href="#about-the-product" class="skip-to-content" data-i18n="shared.skipToContent">Saltar al contenido</a>
 
 <nav class="navbar" id="navbar" role="navigation" aria-label="Navegacion principal" data-i18n-aria-label="shared.nav.aria">
   <div class="navbar-inner">
@@ -124,19 +125,18 @@
   <div class="container-wide">
     <div class="hero-split-layout reveal">
       <div class="page-hero-copy page-hero-copy-left">
-        <div class="badge mb-4" data-i18n="placeholder.product.badge">Sobre el producto</div>
-        <h1 id="about-product-title" data-i18n="placeholder.product.title">Información del producto</h1>
-        <p class="text-lead" data-i18n="placeholder.product.copy">Esta página queda pendiente de publicar una descripción aprobada. Consulta el alcance V1 disponible en la plataforma.</p>
+        <h1 id="about-product-title" data-i18n="about.product.title">Compras y operaciones, de la solicitud a la entrega</h1>
+        <p class="text-lead" data-i18n="about.product.copy">Nexa Buyer permite a los compradores autorizados consultar el catálogo y seguir sus pedidos. Nexa Operations reúne tareas de ventas, almacén y despacho para el equipo que los atiende.</p>
         <div class="hero-cta-row">
-          <a href="platform.html#modules" class="btn btn-primary btn-lg" data-i18n="placeholder.cta">Volver al alcance de producto</a>
-          <a href="../index.html" class="btn btn-secondary btn-lg" data-i18n="shared.nav.home">Inicio</a>
+          <a href="../index.html#get-started" class="btn btn-primary btn-lg" data-i18n="home.downloads.cta">Descargar APKs</a>
+          <a href="platform.html#modules" class="btn btn-secondary btn-lg" data-i18n="shared.nav.registerWorkspace">Alcance del producto</a>
         </div>
       </div>
-      <div class="hero-sidecard" aria-label="Estado de esta página">
-        <div class="hero-sidecard-kicker" data-i18n="placeholder.status.kicker">En preparación</div>
-        <div class="hero-sidecard-title" data-i18n="placeholder.status.title">Contenido pendiente de publicación</div>
+      <div class="hero-sidecard">
+        <div class="hero-sidecard-title" data-i18n="about.product.apps">Dos apps de prueba para Android</div>
         <div class="hero-pill-grid">
-          <div class="page-hero-trust-pill" data-i18n="placeholder.status.pill">En preparación</div>
+          <div class="page-hero-trust-pill">Nexa Buyer · Flutter</div>
+          <div class="page-hero-trust-pill">Nexa Operations · Kotlin</div>
         </div>
       </div>
     </div>
@@ -144,15 +144,16 @@
 </header>
 
 <main>
-  <section class="section section-tight section-after-hero" aria-labelledby="placeholder-heading">
-    <div class="container-wide">
-      <article class="module-card reveal">
-        <div class="module-card-left">
-          <div class="module-card-number">—</div>
-          <h2 id="placeholder-heading" data-i18n="placeholder.notice.title">Contenido en revisión</h2>
-          <p data-i18n="placeholder.notice.copy">Esta sección aún no está publicada. No representa una funcionalidad disponible.</p>
-        </div>
-      </article>
+  <section class="section section-dark-team-video" id="about-product-video" aria-labelledby="about-product-video-title">
+    <div class="container">
+      <h2 class="section-title" id="about-product-video-title" data-i18n="about.product.videoTitle">Sobre el producto · AV2</h2>
+      <p data-i18n="about.product.videoCopy">Primera demostración del catálogo de Buyer y del recorrido de almacén en Operations.</p>
+      <div class="video-player-wrapper">
+        <iframe class="video-iframe" src="https://www.youtube-nocookie.com/embed/G2eSdN8vkjY" title="Sobre el producto · AV2"
+          data-i18n-title="about.product.videoTitle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+          allow="encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <p class="team-video-link"><a href="https://www.youtube.com/shorts/G2eSdN8vkjY" data-i18n="company.team.videoLink">Ver en YouTube</a></p>
     </div>
   </section>
 </main>
