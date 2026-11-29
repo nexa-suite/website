@@ -8319,14 +8319,14 @@ body[data-page^="legal"] {
   background-color: var(--c-base);
 }
 
-.section-dark-team-video {
+.section-project-video {
   padding: 90px 0;
   background-color: var(--c-white);
   border-top: 1px solid var(--c-border);
   text-align: center;
 }
 
-.team-video-link {
+.video-watch-link {
   margin-top: 16px;
 }
 
@@ -8339,10 +8339,6 @@ body[data-page^="legal"] {
   border: 1px solid var(--c-border);
   background-color: var(--c-surface);
   aspect-ratio: 16 / 9;
-}
-
-.section-dark-team-video .video-player-wrapper {
-  border: 1px solid var(--c-border);
 }
 
 .video-iframe {
