@@ -8028,6 +8028,12 @@ body[data-page^="legal"] {
   align-items: start;
 }
 
+.legal-layout > .legal-card-grid:only-child {
+  grid-column: 1 / -1;
+  width: min(100%, 800px);
+  margin-inline: auto;
+}
+
 .legal-toc {
   position: sticky;
   top: 96px;
@@ -8319,14 +8325,14 @@ body[data-page^="legal"] {
   background-color: var(--c-base);
 }
 
-.section-dark-team-video {
+.section-project-video {
   padding: 90px 0;
   background-color: var(--c-white);
   border-top: 1px solid var(--c-border);
   text-align: center;
 }
 
-.team-video-link {
+.video-watch-link {
   margin-top: 16px;
 }
 
@@ -8341,8 +8347,25 @@ body[data-page^="legal"] {
   aspect-ratio: 16 / 9;
 }
 
-.section-dark-team-video .video-player-wrapper {
-  border: 1px solid var(--c-border);
+.video-preview-link {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.video-preview-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-preview-link:focus-visible {
+  outline: 2px solid var(--c-primary);
+  outline-offset: 4px;
+}
+
+.video-preview-action {
+  position: absolute;
 }
 
 .video-iframe {

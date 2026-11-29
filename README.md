@@ -103,7 +103,6 @@ Internal operational Web workspace for tenant teams.
 - `pages/company.html` — Company background and organization information.
 - `pages/about-the-team.html` — Verified project team profiles.
 - `pages/about-the-product.html` — Product architecture and operational scope description.
-- `pages/pricing.html` — Commercial plans, pricing tiers, and enterprise inquiry entry point.
 - `pages/faq.html` — Product scope and frequently asked questions.
 - `pages/solutions/` — Industry target segment solutions (importers, distributors, cold storage).
 - `pages/legal/` — Legal terms, privacy policy, and cookie disclosure.
