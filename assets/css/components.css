@@ -8028,6 +8028,12 @@ body[data-page^="legal"] {
   align-items: start;
 }
 
+.legal-layout > .legal-card-grid:only-child {
+  grid-column: 1 / -1;
+  width: min(100%, 800px);
+  margin-inline: auto;
+}
+
 .legal-toc {
   position: sticky;
   top: 96px;

@@ -1,5 +1,5 @@
-const STORAGE_KEY = 'nexa-lang';
-const DEFAULT_LANG = 'es';
+const STORAGE_KEY = 'nexa-language-choice';
+const DEFAULT_LANG = 'en';
 const TRANSLATIONS = { es: {}, en: {} };
 
 Object.assign(TRANSLATIONS.es, {
@@ -12,7 +12,6 @@ Object.assign(TRANSLATIONS.es, {
   "shared.nav.company": "Empresa",
   "shared.nav.aboutProduct": "Sobre el producto",
   "shared.nav.aboutTeam": "Sobre el equipo",
-  "shared.nav.pricing": "Precios",
   "shared.nav.faq": "FAQ",
   "shared.nav.registerWorkspace": "Alcance del producto",
   "shared.nav.contactUs": "Alcance del producto",
@@ -41,7 +40,7 @@ Object.assign(TRANSLATIONS.es, {
   "shared.footer.resources": "Recursos",
   "shared.footer.productLinks": "<li><a href=\"about-the-product.html\">Sobre el producto</a></li><li><a href=\"platform.html#modules\">Alcance de Nexa V1</a></li><li><a href=\"platform.html#modules\">Estado de implementación</a></li>",
   "shared.footer.companyLinks": "<li><a href=\"about-the-team.html\">Sobre el equipo</a></li><li><a href=\"company.html\">Sobre Nexa</a></li><li><a href=\"faq.html\">Preguntas frecuentes</a></li>",
-  "shared.footer.resourceLinks": "<li><a href=\"pricing.html\">Estado comercial</a></li><li><a href=\"faq.html\">FAQ</a></li><li><a href=\"platform.html#modules\">Alcance de producto</a></li>",
+  "shared.footer.resourceLinks": "<li><a href=\"faq.html\">FAQ</a></li><li><a href=\"platform.html#modules\">Alcance de producto</a></li>",
   "shared.footer.legal": "© 2026 Nexa. Información del producto en revisión.",
   "shared.footer.privacy": "Privacy & Policy",
   "shared.footer.terms": "Terms & Conditions",
@@ -316,7 +315,7 @@ Object.assign(TRANSLATIONS.es, {
   "platform.cta.primary": "Registrar workspace",
   "platform.cta.secondary": "Abrir FAQ",
   "platform.footer.productLinks": `<li><a href="platform.html">Resumen de la plataforma</a></li><li><a href="platform.html#catalog">Datos de producto</a></li><li><a href="platform.html#inventory">Inventario operativo</a></li><li><a href="platform.html#orders">Pedidos B2B</a></li><li><a href="platform.html#traceability">Trazabilidad</a></li>`,
-  "platform.footer.companyLinks": "<li><a href=\"company.html\">Sobre Nexa</a></li><li><a href=\"pricing.html\">Precios</a></li><li><a href=\"about-the-team.html\">Sobre el equipo</a></li><li><a href=\"faq.html\">FAQ</a></li>",
+  "platform.footer.companyLinks": "<li><a href=\"company.html\">Sobre Nexa</a></li><li><a href=\"about-the-team.html\">Sobre el equipo</a></li><li><a href=\"faq.html\">FAQ</a></li>",
   "platform.footer.resourceLinks": "<li><a href=\"platform.html#modules\">Alcance de Nexa V1</a></li><li><a href=\"faq.html\">FAQ</a></li><li><a href=\"solutions/index.html\">Segmentos objetivo</a></li>"
 });
 
@@ -428,8 +427,7 @@ Object.assign(TRANSLATIONS.es, {
   "faq.cta.copy": "Conversa con nuestro equipo para conocer cómo Nexa Suite se adapta al tamaño de tus almacenes y tus requerimientos de frío.",
   "faq.cta.note": "Contacto comercial",
   "faq.cta.meta": "Te respondemos en menos de 24 horas hábiles.",
-  "faq.cta.primary": "Ver soluciones",
-  "faq.cta.secondary": "Planes y precios"
+  "faq.cta.primary": "Ver soluciones"
 });
 
 Object.assign(TRANSLATIONS.es, {
@@ -636,7 +634,6 @@ Object.assign(TRANSLATIONS.en, {
   "shared.nav.company": "Company",
   "shared.nav.aboutProduct": "About the Product",
   "shared.nav.aboutTeam": "About the Team",
-  "shared.nav.pricing": "Pricing",
   "shared.nav.faq": "FAQ",
   "shared.nav.registerWorkspace": "Product scope",
   "shared.nav.contactUs": "Product scope",
@@ -665,7 +662,7 @@ Object.assign(TRANSLATIONS.en, {
   "shared.footer.resources": "Resources",
   "shared.footer.productLinks": "<li><a href=\"about-the-product.html\">About the product</a></li><li><a href=\"platform.html#modules\">Nexa V1 scope</a></li><li><a href=\"platform.html#modules\">Implementation status</a></li>",
   "shared.footer.companyLinks": "<li><a href=\"about-the-team.html\">About the team</a></li><li><a href=\"company.html\">About Nexa</a></li><li><a href=\"faq.html\">Frequently asked questions</a></li>",
-  "shared.footer.resourceLinks": "<li><a href=\"pricing.html\">Commercial status</a></li><li><a href=\"faq.html\">FAQ</a></li><li><a href=\"platform.html#modules\">Product scope</a></li>",
+  "shared.footer.resourceLinks": "<li><a href=\"faq.html\">FAQ</a></li><li><a href=\"platform.html#modules\">Product scope</a></li>",
   "shared.footer.legal": "© 2026 Nexa. Product information under review.",
   "shared.footer.privacy": "Privacy & Policy",
   "shared.footer.terms": "Terms & Conditions",
@@ -941,7 +938,7 @@ Object.assign(TRANSLATIONS.en, {
   "platform.cta.primary": "Register workspace",
   "platform.cta.secondary": "Open FAQ",
   "platform.footer.productLinks": `<li><a href="platform.html">Platform overview</a></li><li><a href="platform.html#catalog">Product data</a></li><li><a href="platform.html#inventory">Operational inventory</a></li><li><a href="platform.html#orders">B2B orders</a></li><li><a href="platform.html#traceability">Traceability</a></li>`,
-  "platform.footer.companyLinks": "<li><a href=\"company.html\">About Nexa</a></li><li><a href=\"pricing.html\">Pricing</a></li><li><a href=\"about-the-team.html\">About the team</a></li><li><a href=\"faq.html\">FAQ</a></li>",
+  "platform.footer.companyLinks": "<li><a href=\"company.html\">About Nexa</a></li><li><a href=\"about-the-team.html\">About the team</a></li><li><a href=\"faq.html\">FAQ</a></li>",
   "platform.footer.resourceLinks": "<li><a href=\"platform.html#modules\">Nexa V1 scope</a></li><li><a href=\"faq.html\">FAQ</a></li><li><a href=\"solutions/index.html\">Target segments</a></li>"
 });
 
@@ -1053,8 +1050,7 @@ Object.assign(TRANSLATIONS.en, {
   "faq.cta.copy": "Talk with our solutions team to learn how Nexa Suite adapts to your warehouse scale and cold-chain requirements.",
   "faq.cta.note": "Commercial contact",
   "faq.cta.meta": "We respond within 24 business hours.",
-  "faq.cta.primary": "View solutions",
-  "faq.cta.secondary": "Pricing & Plans"
+  "faq.cta.primary": "View solutions"
 });
 
 Object.assign(TRANSLATIONS.en, {
@@ -1251,56 +1247,6 @@ Object.assign(TRANSLATIONS.en, {
 
 Object.assign(TRANSLATIONS.es, {
   "home.hero.stat2Value": "Operations Mobile",
-  "pricing.meta.description": "Planes comerciales y modelos de suscripción de Nexa Suite para operaciones logísticas B2B.",
-  "pricing.meta.ogTitle": "Nexa — Planes y Precios",
-  "pricing.meta.ogDescription": "Conoce los planes y modelos de suscripción de Nexa Suite para distribuidores, mayoristas y operadores de frío.",
-  "pricing.meta.title": "Nexa — Planes y Precios",
-  "pricing.hero.badge": "Propuesta comercial",
-  "pricing.hero.title": "Planes adaptados a tu escala operativa.",
-  "pricing.hero.copy": "Modelos comerciales transparentes y modulares para importadores, distribuidores y operadores de frío.",
-  "pricing.hero.panelAria": "Información de planes comerciales",
-  "pricing.hero.panelTitle": "Modelo de suscripción",
-  "pricing.hero.panelKicker": "Implementación",
-  "pricing.hero.panelStatus": "Onboarding Guiado",
-  "pricing.hero.panelCopy": "Acompañamiento especializado para configurar tus catálogos, almacenes y reglas de lote.",
-  "pricing.hero.panelStep1": "Facturación mensual o anual",
-  "pricing.hero.panelStep2": "Sin costos ocultos por transacción",
-  "pricing.hero.panelStep3": "Soporte y actualizaciones continuas",
-  "pricing.hero.primary": "Explorar planes",
-  "pricing.plans.badge": "Niveles comerciales",
-  "pricing.plans.title": "Elige el plan adecuado para tu operación",
-  "pricing.plans.copy": "Diseñado para adaptarse a la infraestructura de tu negocio, con soporte y capacidad según tu volumen.",
-  "pricing.plan1.eyebrow": "Distribución local",
-  "pricing.plan1.title": "Distribución B2B",
-  "pricing.plan1.price": "A medida <span>/ mensual</span>",
-  "pricing.plan1.desc": "Para distribuidoras y mayoristas que requieren sincronizar pedidos comerciales con stock de bodega.",
-  "pricing.plan1.f1": "Gestión de catálogo y pedidos B2B",
-  "pricing.plan1.f2": "Control de existencias y bodegas",
-  "pricing.plan1.f3": "Handoffs y hojas de despacho",
-  "pricing.plan1.f4": "Soporte técnico estándar",
-  "pricing.plan2.badge": "Más elegido",
-  "pricing.plan2.eyebrow": "Perecibles & Frío",
-  "pricing.plan2.title": "Mayorista & Frío",
-  "pricing.plan2.price": "Cotizar <span>/ mensual</span>",
-  "pricing.plan2.desc": "Para importadores y cámaras con control estricto de vencimiento (FEFO) y temperatura de productos.",
-  "pricing.plan2.f1": "Todo lo del plan Distribución",
-  "pricing.plan2.f2": "Picking FEFO por fecha de vencimiento",
-  "pricing.plan2.f3": "Registro térmico y recepción por lote",
-  "pricing.plan2.f4": "Buyer Portal para clientes recurrentes",
-  "pricing.plan2.f5": "Soporte prioritario y onboarding asistido",
-  "pricing.plan3.eyebrow": "Gran escala",
-  "pricing.plan3.title": "Enterprise",
-  "pricing.plan3.price": "Personalizado <span>/ anual</span>",
-  "pricing.plan3.desc": "Para cadenas logísticas, múltiples almacenes regionales y operaciones con altos volúmenes de despacho.",
-  "pricing.plan3.f1": "Todo lo del plan Mayorista",
-  "pricing.plan3.f2": "Multi-almacén y multi-tenant ilimitado",
-  "pricing.plan3.f3": "SLA de disponibilidad garantizado 99.9%",
-  "pricing.plan3.f4": "Gerente de cuenta técnico dedicado",
-  "pricing.plan3.f5": "Capacitación in-situ y migración de datos",
-  "pricing.custom.tag": "¿Necesitas una cotización personalizada?",
-  "pricing.custom.title": "Evaluamos tus flujos de frío e inventario",
-  "pricing.custom.copy": "Nuestros consultores analizan tu volumen de SKU, número de bodegas y requerimientos de trazabilidad para entregarte una propuesta sin compromiso.",
-  "pricing.custom.cta": "Consultar con un especialista",
   "company.origin.badge": "Contexto",
   "company.status.kicker": "Estado de Nexa",
   "company.status.title": "Alcance definido; preparación productiva abierta.",
@@ -1329,56 +1275,6 @@ Object.assign(TRANSLATIONS.es, {
   "placeholder.cta": "Volver al alcance de producto"
 });
 Object.assign(TRANSLATIONS.en, {
-  "pricing.meta.description": "Nexa Suite commercial plans and subscription tiers for B2B logistics operations.",
-  "pricing.meta.ogTitle": "Nexa — Pricing & Plans",
-  "pricing.meta.ogDescription": "Explore commercial plans and subscription tiers for distributors, wholesalers, and cold storage facilities.",
-  "pricing.meta.title": "Nexa — Pricing & Plans",
-  "pricing.hero.badge": "Commercial proposal",
-  "pricing.hero.title": "Plans tailored to your operational scale.",
-  "pricing.hero.copy": "Transparent and modular commercial models for importers, distributors, and cold storage operators.",
-  "pricing.hero.panelAria": "Commercial plan information",
-  "pricing.hero.panelTitle": "Subscription model",
-  "pricing.hero.panelKicker": "Implementation",
-  "pricing.hero.panelStatus": "Guided Onboarding",
-  "pricing.hero.panelCopy": "Dedicated advisory to configure your product catalogs, warehouses, and lot-control rules.",
-  "pricing.hero.panelStep1": "Monthly or annual billing",
-  "pricing.hero.panelStep2": "No hidden per-transaction fees",
-  "pricing.hero.panelStep3": "Continuous support and platform updates",
-  "pricing.hero.primary": "Explore plans",
-  "pricing.plans.badge": "Commercial tiers",
-  "pricing.plans.title": "Choose the right plan for your operations",
-  "pricing.plans.copy": "Designed to scale with your business infrastructure, offering capacity and support matching your volume.",
-  "pricing.plan1.eyebrow": "Local distribution",
-  "pricing.plan1.title": "B2B Distribution",
-  "pricing.plan1.price": "Tailored <span>/ month</span>",
-  "pricing.plan1.desc": "For distributors and wholesalers needing to synchronize commercial sales orders with warehouse stock.",
-  "pricing.plan1.f1": "Catalog management and B2B orders",
-  "pricing.plan1.f2": "Warehouse stock and inventory control",
-  "pricing.plan1.f3": "Handoffs and dispatch manifests",
-  "pricing.plan1.f4": "Standard technical support",
-  "pricing.plan2.badge": "Most popular",
-  "pricing.plan2.eyebrow": "Perishables & Cold Chain",
-  "pricing.plan2.title": "Wholesale & Cold Chain",
-  "pricing.plan2.price": "Quote <span>/ month</span>",
-  "pricing.plan2.desc": "For importers and cold storage facilities requiring strict expiration tracking (FEFO) and temperature logs.",
-  "pricing.plan2.f1": "Everything in B2B Distribution plan",
-  "pricing.plan2.f2": "FEFO picking by expiration date",
-  "pricing.plan2.f3": "Thermal logging and batch receiving",
-  "pricing.plan2.f4": "Buyer Portal for recurring customers",
-  "pricing.plan2.f5": "Priority support and assisted onboarding",
-  "pricing.plan3.eyebrow": "Large scale",
-  "pricing.plan3.title": "Enterprise",
-  "pricing.plan3.price": "Custom <span>/ year</span>",
-  "pricing.plan3.desc": "For logistics supply chains, multiple regional warehouses, and high-volume dispatch operations.",
-  "pricing.plan3.f1": "Everything in Wholesale & Cold Chain plan",
-  "pricing.plan3.f2": "Unlimited multi-warehouse and multi-tenant setup",
-  "pricing.plan3.f3": "99.9% uptime Service Level Agreement (SLA)",
-  "pricing.plan3.f4": "Dedicated technical account manager",
-  "pricing.plan3.f5": "On-site staff training and data migration",
-  "pricing.custom.tag": "Need a custom proposal?",
-  "pricing.custom.title": "We assess your cold chain and inventory workflows",
-  "pricing.custom.copy": "Our solution consultants analyze your SKU volume, warehouse network, and traceability requirements to provide a no-obligation quote.",
-  "pricing.custom.cta": "Consult with a specialist",
   "company.origin.badge": "Context",
   "company.status.kicker": "Nexa status",
   "company.status.title": "Scope defined; production readiness open.",
@@ -1518,10 +1414,8 @@ Object.assign(TRANSLATIONS.es, {
   "login.mobile.feat2": "Modo offline con sincronización automática en recepción y picking",
   "login.mobile.feat3": "Escaneo GS1-128, validación FEFO y control térmico en tiempo real",
   "login.mobile.btnModules": "Ver módulos operativos",
-  "login.mobile.btnPricing": "Planes y suscripciones",
   "login.help.title": "¿Tu empresa aún no tiene cuenta en Nexa?",
-  "login.help.copy": "Conoce nuestros planes comerciales para mayoristas, importadores y operadores de frío, o agenda una demo guiada.",
-  "login.help.btnPlans": "Conocer Planes",
+  "login.help.copy": "Consulta el alcance de Nexa y las preguntas frecuentes.",
   "login.help.btnFaq": "Preguntas Frecuentes"
 });
 Object.assign(TRANSLATIONS.en, {
@@ -1616,10 +1510,8 @@ Object.assign(TRANSLATIONS.en, {
   "login.mobile.feat2": "Offline mode with automatic sync for receiving and picking",
   "login.mobile.feat3": "GS1-128 scanning, FEFO validation, and real-time thermal controls",
   "login.mobile.btnModules": "View operational modules",
-  "login.mobile.btnPricing": "Plans & subscriptions",
   "login.help.title": "Doesn't your company have a Nexa account yet?",
-  "login.help.copy": "Explore our commercial plans for wholesalers, importers, and cold storage operators, or schedule a guided demo.",
-  "login.help.btnPlans": "Explore Plans",
+  "login.help.copy": "Explore what Nexa does and find answers to common questions.",
   "login.help.btnFaq": "Frequently Asked Questions"
 });
 /* --- Fin Traducciones --- */
@@ -1674,7 +1566,6 @@ function applyLanguage(lang) {
   const safeLang = lang === 'es' ? 'es' : 'en';
   document.documentElement.lang = safeLang === 'es' ? 'es-419' : 'en';
   document.body.dataset.lang = safeLang;
-  window.localStorage.setItem(STORAGE_KEY, safeLang);
 
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     rememberDefault(el, 'html', el.innerHTML);
@@ -1744,7 +1635,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('[data-lang-option]').forEach((button) => {
     button.addEventListener('click', () => {
-      applyLanguage(button.getAttribute('data-lang-option'));
+      const lang = button.getAttribute('data-lang-option');
+      window.localStorage.setItem(STORAGE_KEY, lang);
+      applyLanguage(lang);
     });
   });
 });
